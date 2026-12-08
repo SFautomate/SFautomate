@@ -6,36 +6,28 @@ This is SFautomate
 
 Today I'm a Microsoft 365 Administrator focused on Intune, Security, Automation, and the future of (secure) AI-powered workplaces.
 
-## 🛠️ Tech Stack
+### 💻 Scripting & Development
+
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 🤖 AI & Automation
+
+![LumoAI](https://img.shields.io/badge/LumoAI-8A2BE2?style=for-the-badge)
+![Copilot](https://img.shields.io/badge/Microsoft_Copilot-742774?style=for-the-badge&logo=microsoft&logoColor=white)
 
 ### ☁️ Microsoft Cloud
 
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Intune](https://img.shields.io/badge/Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Defender](https://img.shields.io/badge/Defender-00A4EF?style=for-the-badge&logo=microsoft-defender&logoColor=white)
-![Purview](https://img.shields.io/badge/Purview-7719AA?style=for-the-badge&logo=microsoft&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Defender](https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logo=microsoft-defender&logoColor=white)
 
 ### 🔐 Security & Identity
 
 ![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Defender](https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logo=microsoft-defender&logoColor=white)
 ![Conditional Access](https://img.shields.io/badge/Conditional_Access-5C2D91?style=for-the-badge)
 ![Zero Trust](https://img.shields.io/badge/Zero_Trust-0078D4?style=for-the-badge)
-
-### 🤖 AI & Automation
-
-![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-742774?style=for-the-badge&logo=microsoft&logoColor=white)
-![Azure AI](https://img.shields.io/badge/Azure_AI-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![LumoAI](https://img.shields.io/badge/LumoAI-AI-blueviolet?style=for-the-badge)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-### 💻 Scripting & Development
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### 📱 Device Management
 
